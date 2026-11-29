@@ -1,5 +1,303 @@
 [
   {
+    "mgdbId": 49551,
+    "pID": "3e5cce81e8585467f36c1df3c24df968",
+    "title": "NBA 116:118",
+    "keyword": "11月29日07:00",
+    "sportItemId": "2",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "NBA",
+    "padImg": "https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "黄蜂VS篮网",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日07:00"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e15d9f375001834830244552156/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=f58a4e6317228423260b8b6bdc3ff7f3"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f59fcf475001834830197733695/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=f30c0c3e94aecb6385980514f3e51956"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1d94019a5001834830238087315/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=f91af4797f629ed90a9e04fc438590ef"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49550,
+    "pID": "c413aef6f039e92d66fee40c492a1094",
+    "title": "NBA 91:116",
+    "keyword": "11月29日06:00",
+    "sportItemId": "2",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "NBA",
+    "padImg": "https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "奇才VS魔术",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日06:00"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f13f03f55001834830241173167/playlist_eof.m3u8?t=6b0bd649&us=8bb86811f0&sign=e924b179d0098b11e35d24c75f8058d5"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a6144fb65001834830233491641/playlist_eof.m3u8?t=6b0bd649&us=8bb86811f0&sign=0190117c458a1b7f886a12543059406b"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4db6f5755001834830201701687/playlist_eof.m3u8?t=6b0bd649&us=8bb86811f0&sign=d8956dc1183052ccce1e0d69277670a1"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49338,
+    "pID": "7d335ce6135833b290bb6af167365e3f",
+    "title": "西甲 1:2",
+    "keyword": "11月29日04:00",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "西甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "皇马VS阿拉维斯",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日04:00"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/071b836e5001834830187644999/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=785373fe8988cb98f1743c93c86a9e06"
+        ]
+      },
+      {
+        "name": "超清外语1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a514d1bb5001834830226648343/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=7f4d312b63d8bc8f190b1c11f61a16a3"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49349,
+    "pID": "076eaf22a7432d7764e3acc79ba3d2de",
+    "title": "法甲 2:0",
+    "keyword": "11月29日03:45",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "法甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/52b1faac01114db59798b5191df5c925.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "巴黎圣日耳曼VS洛里昂",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日03:45"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fd6715d75001834830224083681/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=e046fcbb4770722f757fbd41aa3b2e81"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4d70b90b5001834830076104310/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=f4b17d71b54580951f62f25fa775b160"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6594c4d65001834830222159615/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=19983995a00cec8b2cde5232d71aeecf"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49348,
+    "pID": "b858b1c0eb47ead0369f80b191685a46",
+    "title": "法甲 4:1",
+    "keyword": "11月29日03:45",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "法甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/a18b42e31dcc4a75b28663a3ea5998f5.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "尼斯VS特鲁瓦",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日03:45"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/06d323c55001834830231202240/playlist_eof.m3u8?t=6b0bd616&us=50dc454c95&sign=06dfb55f9034d6f7e618e2900dd9046a"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/75d597175001834830222847063/playlist_eof.m3u8?t=6b0bd616&us=50dc454c95&sign=2ab22297bbd43f7e660622dac16ee710"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/224c23425001834830184715487/playlist_eof.m3u8?t=6b0bd616&us=50dc454c95&sign=33a7bdd947f2faf92777dd6409703ccf"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49347,
+    "pID": "4c95e6d7701fdbd112d5a32edc5f52ab",
+    "title": "法甲 2:1",
+    "keyword": "11月29日03:45",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "法甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/9846536cd7d74b17bf06b5dfb6ff5469.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "勒芒VS里尔",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日03:45"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/06d2142a5001834830231200490/playlist_eof.m3u8?t=6b0bd5ee&us=4fdfd0fc9a&sign=60afa1ca473de226f20b0d7d8a971c5b"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16fdef015001834830184267538/playlist_eof.m3u8?t=6b0bd5ee&us=4fdfd0fc9a&sign=0d0ef701b734222b79e54cfdd0e6387f"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/05230db45001834830231196360/playlist_eof.m3u8?t=6b0bd5ee&us=4fdfd0fc9a&sign=f20409997d1c6147b6c68444a6d4a745"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49346,
+    "pID": "d1031035fa71425ae72ed1beddd237ff",
+    "title": "法甲 1:3",
+    "keyword": "11月29日03:45",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "法甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/e96f64865926408e834fa7ba11dcaf7d.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "勒阿弗尔VS斯特拉斯堡",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日03:45"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f14e525a5001834830197580610/playlist_eof.m3u8?t=6b0bd539&us=db6b431749&sign=ded6e2f0739789180def9c603339fa30"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/06d2a46e5001834830231201565/playlist_eof.m3u8?t=6b0bd539&us=db6b431749&sign=921a3a9f93fab84728ea66ea07a626af"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f14e5b225001834830197580834/playlist_eof.m3u8?t=6b0bd539&us=db6b431749&sign=e54f26b6da4699cd3ace0bb61f43ecb1"
+        ]
+      }
+    ]
+  },
+  {
+    "mgdbId": 49342,
+    "pID": "b11f27892c3bcc3b1751952999dee452",
+    "title": "意甲 4:0",
+    "keyword": "11月29日03:45",
+    "sportItemId": "1",
+    "matchStatus": "2",
+    "matchField": "",
+    "competitionName": "意甲",
+    "padImg": "https://cdn.sportnanoapi.com/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
+    "competitionLogo": "",
+    "pkInfoTitle": "国米VS热那亚",
+    "modifyTitle": "",
+    "presenters": "",
+    "matchInfo": {
+      "time": "11月29日03:45"
+    },
+    "nodes": [
+      {
+        "name": "高清回放1(一)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c16b3a485001834830186988371/playlist_eof.m3u8?t=6b0bd54f&us=6558c18727&sign=4080cc5644f7dc2465cc513313b9d10a"
+        ]
+      },
+      {
+        "name": "超清中文1(二)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0ba1381c5001834830231421998/playlist_eof.m3u8?t=6b0bd54f&us=6558c18727&sign=f23370bd74d64ace094c1ec2ac44e93b"
+        ]
+      },
+      {
+        "name": "超清外语1(三)",
+        "url": [
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ca27e8245001834830183287684/playlist_eof.m3u8?t=6b0bd54f&us=6558c18727&sign=1adbf1646225495af3ad32ea41cb9f03"
+        ]
+      }
+    ]
+  },
+  {
     "mgdbId": 49383,
     "pID": "c586f8188c80b38c95d70bca2cb8abcf",
     "title": "沙特超 3:1",
@@ -20,7 +318,7 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7c393d755001834830175441901/playlist_eof.m3u8?t=6b0b903f&us=f6237cdcf7&sign=074d5c212d314fb6f56daba4dff8fe19"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7c393d755001834830175441901/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=2ededee3c791cdda3b72ebcd6ad971cc"
         ]
       }
     ]
@@ -46,19 +344,19 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1acb6af55001834830221239157/playlist_eof.m3u8?t=6b0b900a&us=e467c73c2e&sign=c8d5c41a4974d96703d502a12c94197c"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1acb6af55001834830221239157/playlist_eof.m3u8?t=6b0bd57d&us=7f0fd13671&sign=f3c6454e53b57f66668c2ba4152aece2"
         ]
       },
       {
         "name": "超清中文1(二)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e72dbd65001834830189505131/playlist_eof.m3u8?t=6b0b900a&us=e467c73c2e&sign=f2472f7114499e97ee848b0f8b2be4e6"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e72dbd65001834830189505131/playlist_eof.m3u8?t=6b0bd57d&us=7f0fd13671&sign=eaa5a6142dc84ad81b1b01e1bf988a6d"
         ]
       },
       {
         "name": "超清外语1(三)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3a9ee3535001834830211797300/playlist_eof.m3u8?t=6b0b900a&us=e467c73c2e&sign=974ce80b426a5f5ec082c3017bab75cf"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3a9ee3535001834830211797300/playlist_eof.m3u8?t=6b0bd57d&us=7f0fd13671&sign=deef186c758ba6dffef5eb156ceb7f2c"
         ]
       }
     ]
@@ -84,19 +382,19 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d0fba9615001834830064564568/playlist_eof.m3u8?t=6b0b901d&us=69ab646b46&sign=ebba02080211b698383a52db304c7611"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d0fba9615001834830064564568/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=5d58d8aaedc74616cf5a3cc77f22af7c"
         ]
       },
       {
         "name": "超清中文1(二)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ac95ad15001834830221235904/playlist_eof.m3u8?t=6b0b901d&us=69ab646b46&sign=32f1a9f5ba516acf03f1f354da530115"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ac95ad15001834830221235904/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=2d8bb2c9476e661d8a5cbc9550b7b1d1"
         ]
       },
       {
         "name": "超清外语1(三)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d8ce9a1a5001834830173026486/playlist_eof.m3u8?t=6b0b901d&us=69ab646b46&sign=961c9e48976bf119ab2da185098ecf52"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d8ce9a1a5001834830173026486/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=378a10fda279e8e5c58de83b45151beb"
         ]
       }
     ]
@@ -122,19 +420,19 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9787b0175001834830189219220/playlist_eof.m3u8?t=6b0b8fec&us=d63adbb931&sign=cbe823732420195e0273491945fb0057"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9787b0175001834830189219220/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=1926a9a33188aecca107c2684b44e01e"
         ]
       },
       {
         "name": "超清中文1(二)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/18a9d1ea5001834830221164230/playlist_eof.m3u8?t=6b0b8fec&us=d63adbb931&sign=79bc73487502c8527e90eba494ca0f8d"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/18a9d1ea5001834830221164230/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=905e27ec8299d3d57eef17271c5e4e50"
         ]
       },
       {
         "name": "超清外语1(三)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/18a842105001834830221161734/playlist_eof.m3u8?t=6b0b8fec&us=d63adbb931&sign=6aec9788b0124e0f6368c65c2126bad1"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/18a842105001834830221161734/playlist_eof.m3u8?t=6b0bd57c&us=2fd0bcf0c5&sign=8f537a9478a881279e8da5364f943a7e"
         ]
       }
     ]
@@ -160,19 +458,19 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c8e8660f5001834830169697695/playlist_eof.m3u8?t=6b0b900b&us=cdd76f0f62&sign=3b8e31f10e38efaccae6d3da0e04db3b"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c8e8660f5001834830169697695/playlist_eof.m3u8?t=6b0bd67a&us=847bbb4499&sign=64248aa937ad7a3c266b0f168014dc79"
         ]
       },
       {
         "name": "超清中文1(二)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/81c122425001834830063479718/playlist_eof.m3u8?t=6b0b900b&us=cdd76f0f62&sign=39e2321f6db0f0afd8ad06dc39b4da12"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/81c122425001834830063479718/playlist_eof.m3u8?t=6b0bd67a&us=847bbb4499&sign=df1e32ee4487cde867acca7492197249"
         ]
       },
       {
         "name": "超清外语1(三)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/57ccd3465001834830218899480/playlist_eof.m3u8?t=6b0b900b&us=cdd76f0f62&sign=3bd5fcc09e9dafd02aa1afcd7128e2d4"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/57ccd3465001834830218899480/playlist_eof.m3u8?t=6b0bd67a&us=847bbb4499&sign=6b77a353ae5acd8339a0a9d9bcd38919"
         ]
       }
     ]
@@ -198,19 +496,19 @@
       {
         "name": "高清回放1(一)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2be1b8195001834830204381198/playlist_eof.m3u8?t=6b0b8f7f&us=f414950f65&sign=43561532bc15154f48d39ebf4c59855d"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2be1b8195001834830204381198/playlist_eof.m3u8?t=6b0bd67b&us=682610de40&sign=6105bf37e50d5dcda5db9bddc6984e80"
         ]
       },
       {
         "name": "超清中文1(二)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/722981605001834830185890138/playlist_eof.m3u8?t=6b0b8f7f&us=f414950f65&sign=d4b88af18de9f5bcef586b815d9de8f9"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/722981605001834830185890138/playlist_eof.m3u8?t=6b0bd67b&us=682610de40&sign=87da6404a396799e31b7e3e6ed1006c6"
         ]
       },
       {
         "name": "超清外语1(三)",
         "url": [
-          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78709bf55001834830205323944/playlist_eof.m3u8?t=6b0b8f7f&us=f414950f65&sign=80a54e7328e7fe3481d185dd586cc728"
+          "https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78709bf55001834830205323944/playlist_eof.m3u8?t=6b0bd67b&us=682610de40&sign=38bbaff902cc5fd3f7b9cef022f1fa3a"
         ]
       }
     ]
